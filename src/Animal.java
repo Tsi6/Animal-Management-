@@ -1,7 +1,7 @@
 public class Animal {
     protected String name;
 
-    public Animal(String name) {
+    public Animal(String name ) {
         this.name = name;
     }
 
@@ -13,17 +13,18 @@ public class Animal {
         System.out.println("Animal makes a sound");
     }
 }
- class Dog extends Animal {
+
+class Dog extends Animal {
     public Dog(String name) {
         super(name);
     }
 
-    void sound() {
+    void sound(){
         System.out.println("Dog barks");
     }
 
-    void display(){
+    void display() {
         System.out.println(super.name);
         this.sound();
     }
- }
+}
